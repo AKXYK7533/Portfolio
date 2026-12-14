@@ -21,9 +21,8 @@ LANG.en = {
   // Navigation
   "nav.about": `About`,
   "nav.journey": `Journey`,
-  "nav.experience": `Experience`,
   "nav.projects": `Projects`,
-  "nav.skills": `Skills`,
+  "nav.recognition": `Awards`,
   "nav.contact": `Contact`,
   "nav.skip": `Skip to content`,
 
@@ -31,17 +30,11 @@ LANG.en = {
   "hero.kicker": `Laos → South Korea · 2021–2026`,
   "hero.name": `Anousack Xayyakham`,
   "hero.role": `Interpreter · Teacher · Content Creator · AI Web Builder`,
-  "hero.lead": `I am Global Korean Scholarship 2021 student and I connect people across languages and cultures, and I build digital tools that solve real problems. This is the story of mine in South Korea.`,
+  "hero.lead": `A Global Korea Scholarship student from Laos. I connect people across languages and cultures, and I build digital tools that solve real problems.`,
   "hero.btnJourney": `Explore my journey`,
   "hero.btnContact": `Get in touch`,
   "hero.scroll": `Scroll`,
   "stat.topik": `TOPIK level · Korean`,
-  "do.label": `What I do`,
-  "do.interpret": `Interpreting`,
-  "do.teach": `Teaching`,
-  "do.mc": `MC & events`,
-  "do.video": `Video storytelling`,
-  "do.web": `AI web building`,
   "stat.languages": `Languages`,
   "stat.interns": `Internships in Busan`,
   "stat.awards": `Awards & scholarships`,
@@ -50,17 +43,18 @@ LANG.en = {
   // About
   "about.eyebrow": `About me`,
   "about.title": `Bridging cultures, building solutions`,
-  "about.statement": `I studied in Busan, South Korea for 5 years and 8 months and I graduated from BUFS on Augest 2026. I learned that the most valuable lessons happen outside the classroom.`,
-  "about.p1": `During my studies I translated for KOICA projects, dental clinics and ASEAN events, hosted university events as an MC, completed two internships in Busan, and volunteered whenever I could.`,
-  "about.p2": `I also love making content creation and Telling stories visually is one of my favorite ways to share an experience.`,
-  "about.p3": `Recently I've been using AI to design, build and deploy websites and business tools, including a point-of-sale system for my mom's restaurant and a 24/7 information service for my internship company.`,
+  "about.p1": `I came to South Korea in 2021 on the Global Korea Scholarship and graduated from Busan University of Foreign Studies in August 2026 with a degree in Computer Science.`,
+  "about.p2": `Along the way I interpreted for KOICA projects, ASEAN events and a dental clinic, hosted university events as an MC, taught in Korean classrooms and completed two internships in Busan.`,
+  "about.p3": `Today I use AI to design and build real tools, like a POS system for my mom's restaurant and a 24/7 information service for DenQ Implant.`,
   "about.photoCaption": `Graduation day · BUFS`,
-  "pillar.connect.title": `Connect`,
-  "pillar.connect.text": `Interpreting and hosting in Korean, English and Thai so people can understand each other.`,
-  "pillar.create.title": `Create`,
-  "pillar.create.text": `Content Creation video to tell stories visually.`,
-  "pillar.build.title": `Build`,
-  "pillar.build.text": `Designing and deploying websites and business tools with AI.`,
+  "fact.edu.label": `Education`,
+  "fact.edu.value": `BSc Computer Science, Busan University of Foreign Studies (2026)`,
+  "fact.lang.label": `Languages`,
+  "fact.lang.value": `Lao (native) · Korean (TOPIK 5) · English · Thai`,
+  "fact.do.label": `What I do`,
+  "fact.do.value": `Interpreting · Teaching · MC · Video · AI web building`,
+  "fact.open.label": `Open to`,
+  "fact.open.value": `TOPIK tutoring, international sales, content creation, AI web development`,
 
   // Journey (timeline)
   "journey.eyebrow": `My journey`,
@@ -152,7 +146,7 @@ LANG.en = {
 
   "dental.title": `Medical interpreter at a dental clinic`,
   "dental.meta": `Medical interpreter`,
-  "dental.text": `Helped foreign patients, espicially Thai and Lao patients communicate with dentists and staff.`,
+  "dental.text": `Helped foreign patients, especially Thai and Lao patients communicate with dentists and staff.`,
 
   "teaching.title": `Cultural teacher at elementary schools`,
   "teaching.meta": `Cultural teacher`,
@@ -160,7 +154,7 @@ LANG.en = {
 
   "wedding.title": `Wedding convention hall`,
   "wedding.meta": `Part-time · Event staff`,
-  "wedding.text": `dishwasher, hall serving and event condinator.`,
+  "wedding.text": `Dishwashing, hall serving and event coordination.`,
 
   "busan.title": `Busan Global City Foundation Scholarship`,
   "busan.meta": `Scholarship`,
@@ -189,7 +183,7 @@ LANG.en = {
 
   "startup.title": `Business Startup Contest`,
   "startup.meta": `Startup competition`,
-  "startup.text": `Won second prize at a business startup contest with idea helping international students be able to do part-time and internship in Busan, South Korea easily.`,
+  "startup.text": `Won second prize at a business startup contest with an idea to help international students find part-time jobs and internships in Busan more easily.`,
   "startup.medal": `2nd Prize`,
 
   "topikStudent.title": `My first student passed TOPIK Level 4`,
@@ -216,19 +210,11 @@ LANG.en = {
   "graduation.meta": `Bachelor's degree in Computer Science`,
   "graduation.text": `Completed my Bachelor's degree in Computer Science at Busan University of Foreign Studies.`,
 
-  // Experience
-  "exp.eyebrow": `Experience`,
-  "exp.title": `Where I've worked and contributed`,
-  "exp.lead": `Real responsibilities, real people, real situations. Select any role to see more.`,
-  "group.intern": `Internships`,
-  "group.interpret": `Interpreting & hosting`,
-  "group.work": `Teaching & part-time work`,
-  "group.volunteer": `Volunteering`,
-
   // Projects & achievements
   "projects.eyebrow": `Projects & achievements`,
   "projects.title": `Things I've built`,
   "projects.more": `Read more`,
+  "recognition.eyebrow": `Awards & certificates`,
   "awards.title": `Recognition along the way`,
   "cert.title": `Certificates & invitations`,
   "cert.topik.label": `Korean proficiency`,
@@ -238,50 +224,10 @@ LANG.en = {
   "cert.asean.label": `Invitation`,
   "cert.asean.title": `ASEAN Youth Career Mentor: guest speaker invitation`,
 
-  // Skills
-  "skills.eyebrow": `Skills & expertise`,
-  "skills.title": `What I bring to a team`,
-  "skills.lang": `Languages`,
-  "skills.comm": `Communication`,
-  "skills.digital": `Digital`,
-  "skills.business": `Business & people`,
-  "lang.lao": `Lao`,
-  "lang.korean": `Korean`,
-  "lang.english": `English`,
-  "lang.thai": `Thai`,
-  "lang.native": `Native`,
-  "lang.fluent": `Fluent`,
-  "lang.topik": `TOPIK Level 5`,
-  "skill.translate.title": `Translation & interpreting`,
-  "skill.translate.text": `Korean ↔ English ↔ Thai for government projects, clinics and events.`,
-  "skill.mc.title": `MC & public speaking`,
-  "skill.mc.text": `Hosting university events with confidence in multiple languages.`,
-  "skill.teach.title": `Teaching`,
-  "skill.teach.text": `Cultural classes for Korean elementary school students.`,
-  "skill.ai.title": `AI web development`,
-  "skill.ai.text": `Building and deploying websites and web apps with AI tools.`,
-  "skill.video.title": `Video recording & editing`,
-  "skill.video.text": `Filming, editing and telling stories through video.`,
-  "skill.office.title": `Microsoft Office`,
-  "skill.office.text": `Excel, Word and PowerPoint for reports, data and presentations.`,
-  "skill.service.title": `Customer service`,
-  "skill.service.text": `Hospitality experience from restaurants and wedding events.`,
-  "skill.expo.title": `International exhibitions`,
-  "skill.expo.text": `Represented a Korean company at an exhibition in Dubai.`,
-
   // Moments (videos & gallery)
   "videos.eyebrow": `Moments`,
   "videos.title": `Stories I've filmed and edited`,
   "gallery.title": `Life in Korea`,
-
-  // Education
-  "edu.eyebrow": `Education`,
-  "edu.title": `Academic background`,
-  "edu.degree": `Bachelor's degree in Computer Science`,
-  "edu.school": `Busan University of Foreign Studies (BUFS), South Korea`,
-  "edu.note": `Supported by the Global Korea Scholarship and the Busan Global City Foundation Scholarship.`,
-  "edu.tagGks": `GKS Scholar`,
-  "edu.tagTopik": `TOPIK Level 5`,
 
   // Contact & footer
   "contact.eyebrow": `Contact`,
