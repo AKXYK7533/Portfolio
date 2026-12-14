@@ -1,0 +1,396 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Anousack Xayyakham | Interpreter, Teacher & AI Web Builder</title>
+  <meta name="description" content="Anousack Xayyakham: a Lao graduate of Busan University of Foreign Studies. Interpreter, MC, teacher, content creator and AI web builder working in Korean, English and Thai.">
+  <meta name="theme-color" content="#0b1f3a">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Anousack Xayyakham | Portfolio">
+  <meta property="og:description" content="Five years in South Korea, 2021–2026: interpreting, teaching, internships, and tools built with AI.">
+  <meta property="og:image" content="images/graduation.jpg">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Anousack Xayyakham",
+    "jobTitle": "Interpreter, Teacher, Content Creator, AI Web Builder",
+    "alumniOf": "Busan University of Foreign Studies",
+    "knowsLanguage": ["lo", "ko", "en", "th"]
+  }
+  </script>
+
+  <!-- Set theme + motion flags before the page paints (prevents a flash) -->
+  <script>
+    (function () {
+      var root = document.documentElement;
+      root.classList.add("js");
+      try {
+        var saved = localStorage.getItem("theme");
+        if (saved) root.dataset.theme = saved;
+      } catch (e) {}
+    })();
+  </script>
+
+  <!-- Phetsarath OT (official Lao font) -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/phetsarath@5.3.0/400.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/phetsarath@5.3.0/700.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!--
+    TEXT ON THIS PAGE LIVES IN THE lang/ FOLDER.
+    Each element with data-i18n="some.key" gets its words from lang/en.js.
+    Timeline, experience, projects and awards are built from data.js.
+    To change the wording, edit those files, not this one.
+  -->
+  <a class="skip" href="#main" data-i18n="nav.skip">Skip to content</a>
+  <div class="progress" id="progress" aria-hidden="true"></div>
+
+  <!-- ========== NAVIGATION ========== -->
+  <header class="nav" id="nav">
+    <div class="container nav__inner">
+      <a href="#top" class="logo" aria-label="Anousack Xayyakham, back to top">
+        <span class="logo__mark">AX</span>
+        <span class="logo__name">Anousack</span>
+      </a>
+      <nav class="nav__links" id="navLinks" aria-label="Main">
+        <a href="#about" data-i18n="nav.about">About</a>
+        <a href="#journey" data-i18n="nav.journey">Journey</a>
+        <a href="#experience" data-i18n="nav.experience">Experience</a>
+        <a href="#projects" data-i18n="nav.projects">Projects</a>
+        <a href="#skills" data-i18n="nav.skills">Skills</a>
+        <a href="#contact" class="nav__cta" data-i18n="nav.contact">Contact</a>
+      </nav>
+      <div class="nav__actions">
+        <!--
+          Language switcher is hidden while the English version is being finalised.
+          To bring it back: remove the "hidden" attribute below.
+        -->
+        <select id="langSelect" class="lang-select" aria-label="Choose language" hidden>
+          <option value="en">English</option>
+          <option value="lo" lang="lo">ລາວ</option>
+          <option value="th">ไทย</option>
+          <option value="ko">한국어</option>
+        </select>
+        <button class="icon-btn" id="themeToggle" aria-label="Toggle dark mode">◐</button>
+        <button class="icon-btn nav__burger" id="burger" aria-label="Open menu" aria-expanded="false" aria-controls="navLinks">☰</button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- ========== HERO ========== -->
+    <section class="hero" id="top">
+      <div class="hero__glow" aria-hidden="true"></div>
+      <div class="container hero__inner">
+        <div class="hero__text">
+          <p class="kicker mono" data-i18n="hero.kicker"></p>
+          <p class="hero__hello" aria-hidden="true">
+            <span class="hello is-on">Hello</span>
+            <span class="hello" lang="lo">ສະບາຍດີ</span>
+            <span class="hello" lang="ko">안녕하세요</span>
+            <span class="hello" lang="th">สวัสดี</span>
+          </p>
+          <h1 class="hero__name" id="heroName" data-i18n="hero.name"></h1>
+          <p class="hero__role mono" data-i18n="hero.role"></p>
+          <p class="hero__lead" data-i18n="hero.lead"></p>
+          <div class="hero__buttons">
+            <a href="#journey" class="btn btn--primary"><span data-i18n="hero.btnJourney"></span> <span aria-hidden="true">→</span></a>
+            <a href="#contact" class="btn btn--ghost" data-i18n="hero.btnContact"></a>
+          </div>
+          <ul class="stats">
+            <li><strong data-count="5">5</strong><span data-i18n="stat.topik"></span></li>
+            <li><strong data-count="4">4</strong><span data-i18n="stat.languages"></span></li>
+            <li><strong data-count="2">2</strong><span data-i18n="stat.interns"></span></li>
+            <li><strong data-count="4">4</strong><span data-i18n="stat.awards"></span></li>
+          </ul>
+        </div>
+
+        <figure class="globe" aria-label="Globe showing routes from Laos to Busan, and from Busan to Dubai, China and Japan">
+          <canvas id="globe"></canvas>
+          <figcaption class="globe__caption mono"><span class="dot"></span><span data-i18n="globe.caption"></span></figcaption>
+        </figure>
+      </div>
+      <a href="#about" class="scroll-cue mono" aria-label="Scroll to About"><span data-i18n="hero.scroll"></span><i></i></a>
+    </section>
+
+    <!-- ========== WHAT I DO ========== -->
+    <section class="strip" aria-labelledby="stripLabel">
+      <div class="container strip__inner">
+        <p class="strip__label mono" id="stripLabel" data-i18n="do.label"></p>
+        <ul class="strip__list">
+          <li><span class="mono">01</span><b data-i18n="do.interpret"></b></li>
+          <li><span class="mono">02</span><b data-i18n="do.teach"></b></li>
+          <li><span class="mono">03</span><b data-i18n="do.mc"></b></li>
+          <li><span class="mono">04</span><b data-i18n="do.video"></b></li>
+          <li><span class="mono">05</span><b data-i18n="do.web"></b></li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ========== ABOUT ========== -->
+    <section class="section" id="about">
+      <div class="container">
+        <div class="section__head reveal">
+          <p class="eyebrow mono" data-i18n="about.eyebrow"></p>
+          <h2 data-i18n="about.title"></h2>
+        </div>
+
+        <p class="statement" id="statement" data-i18n="about.statement"></p>
+
+        <div class="about">
+          <figure class="portrait reveal" data-tilt>
+            <div class="photo photo--portrait" data-src="images/graduation.jpg" data-label="Graduation portrait"></div>
+            <figcaption class="portrait__tag mono" data-i18n="about.photoCaption"></figcaption>
+          </figure>
+
+          <div class="about__body">
+            <div class="about__story reveal">
+              <p data-i18n="about.p1"></p>
+              <p data-i18n="about.p2"></p>
+              <p data-i18n="about.p3"></p>
+            </div>
+            <ol class="pillars">
+              <li class="pillar reveal"><span class="pillar__num mono">01</span><h3 data-i18n="pillar.connect.title"></h3><p data-i18n="pillar.connect.text"></p></li>
+              <li class="pillar reveal"><span class="pillar__num mono">02</span><h3 data-i18n="pillar.create.title"></h3><p data-i18n="pillar.create.text"></p></li>
+              <li class="pillar reveal"><span class="pillar__num mono">03</span><h3 data-i18n="pillar.build.title"></h3><p data-i18n="pillar.build.text"></p></li>
+            </ol>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== JOURNEY (TIMELINE 2021–2026) ========== -->
+    <!-- Year panels are built from data.js by script.js -->
+    <section class="tl" id="journey" aria-label="My journey 2021 to 2026">
+      <nav class="tl__rail" id="tlRail" aria-label="Jump to year">
+      </nav>
+      <div class="tl__track" id="tlTrack">
+        <div class="tl__panel tl__panel--intro">
+          <div class="tl__intro">
+            <p class="eyebrow mono" data-i18n="journey.eyebrow"></p>
+            <h2 data-i18n="journey.title"></h2>
+            <p class="tl__lead" data-i18n="journey.lead"></p>
+          </div>
+        </div>
+        <div class="tl__panel tl__panel--end" id="tlEnd">
+          <div class="tl__intro">
+            <h2 data-i18n="journey.endTitle"></h2>
+            <p class="tl__lead" data-i18n="journey.endText"></p>
+            <a href="#contact" class="btn btn--primary" data-i18n="journey.endBtn"></a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== EXPERIENCE ========== -->
+    <section class="section" id="experience">
+      <div class="container">
+        <div class="section__head reveal">
+          <p class="eyebrow mono" data-i18n="exp.eyebrow"></p>
+          <h2 data-i18n="exp.title"></h2>
+          <p class="section__lead" data-i18n="exp.lead"></p>
+        </div>
+        <div class="roles" id="roles"></div>
+      </div>
+      <div class="peek" id="peek" aria-hidden="true"><img alt=""></div>
+    </section>
+
+    <!-- ========== PROJECTS & ACHIEVEMENTS ========== -->
+    <section class="section section--alt" id="projects">
+      <div class="container">
+        <div class="section__head reveal">
+          <p class="eyebrow mono" data-i18n="projects.eyebrow"></p>
+          <h2 data-i18n="projects.title"></h2>
+        </div>
+        <div class="stack" id="projectList"></div>
+
+        <h3 class="subhead reveal" data-i18n="awards.title"></h3>
+        <div class="awards" id="awardList"></div>
+
+        <!-- Certificates: put the scans in images/ with these exact names. Click a certificate to see it full size. -->
+        <h3 class="subhead reveal" data-i18n="cert.title"></h3>
+        <div class="certs">
+          <figure class="cert reveal">
+            <div class="photo photo--doc" data-src="images/cert-topik.jpg" data-label="TOPIK certificate"></div>
+            <figcaption><span class="cert__label mono" data-i18n="cert.topik.label"></span><b data-i18n="cert.topik.title"></b></figcaption>
+          </figure>
+          <figure class="cert reveal">
+            <div class="photo photo--doc" data-src="images/cert-gks.jpg" data-label="GKS completion certificate"></div>
+            <figcaption><span class="cert__label mono" data-i18n="cert.gks.label"></span><b data-i18n="cert.gks.title"></b></figcaption>
+          </figure>
+          <figure class="cert reveal">
+            <div class="photo photo--doc" data-src="images/cert-asean-mentor.jpg" data-label="ASEAN Youth Career Mentor guest speaker invitation"></div>
+            <figcaption><span class="cert__label mono" data-i18n="cert.asean.label"></span><b data-i18n="cert.asean.title"></b></figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== SKILLS ========== -->
+    <section class="section" id="skills">
+      <div class="container">
+        <div class="section__head reveal">
+          <p class="eyebrow mono" data-i18n="skills.eyebrow"></p>
+          <h2 data-i18n="skills.title"></h2>
+        </div>
+
+        <div class="skills">
+          <div class="skill-group skill-group--lang reveal">
+            <h3 class="mono" data-i18n="skills.lang"></h3>
+            <ul class="langs">
+              <li><span lang="lo" class="langs__script">ລາວ</span><b data-i18n="lang.lao"></b><em data-i18n="lang.native"></em></li>
+              <li><span lang="ko" class="langs__script">한국어</span><b data-i18n="lang.korean"></b><em data-i18n="lang.topik"></em></li>
+              <li><span class="langs__script">Aa</span><b data-i18n="lang.english"></b><em data-i18n="lang.fluent"></em></li>
+              <li><span lang="th" class="langs__script">ไทย</span><b data-i18n="lang.thai"></b><em data-i18n="lang.fluent"></em></li>
+            </ul>
+          </div>
+
+          <div class="skill-group reveal">
+            <h3 class="mono" data-i18n="skills.comm"></h3>
+            <dl>
+              <dt data-i18n="skill.translate.title"></dt><dd data-i18n="skill.translate.text"></dd>
+              <dt data-i18n="skill.mc.title"></dt><dd data-i18n="skill.mc.text"></dd>
+              <dt data-i18n="skill.teach.title"></dt><dd data-i18n="skill.teach.text"></dd>
+            </dl>
+          </div>
+
+          <div class="skill-group reveal">
+            <h3 class="mono" data-i18n="skills.digital"></h3>
+            <dl>
+              <dt data-i18n="skill.ai.title"></dt><dd data-i18n="skill.ai.text"></dd>
+              <dt data-i18n="skill.video.title"></dt><dd data-i18n="skill.video.text"></dd>
+              <dt data-i18n="skill.office.title"></dt><dd data-i18n="skill.office.text"></dd>
+            </dl>
+          </div>
+
+          <div class="skill-group reveal">
+            <h3 class="mono" data-i18n="skills.business"></h3>
+            <dl>
+              <dt data-i18n="skill.service.title"></dt><dd data-i18n="skill.service.text"></dd>
+              <dt data-i18n="skill.expo.title"></dt><dd data-i18n="skill.expo.text"></dd>
+            </dl>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== MOMENTS: VIDEO & GALLERY ========== -->
+    <section class="section section--alt" id="moments">
+      <div class="container">
+        <div class="section__head reveal">
+          <p class="eyebrow mono" data-i18n="videos.eyebrow"></p>
+          <h2 data-i18n="videos.title"></h2>
+        </div>
+        <!--
+          To add a video: replace VIDEO_ID_1 with a YouTube link or a video file.
+          Examples: data-youtube="https://youtu.be/abc123"  or  data-youtube="videos/my-video.mp4"
+          data-label = the video's name (read by screen readers)
+          Optional: data-poster="images/my-cover.jpg" shows your own cover picture instead of YouTube's thumbnail
+        -->
+        <div class="videos">
+          <div class="video reveal" data-youtube="https://youtu.be/uS2Y33_TG-c?si=8IOi4J16aT060fTW" data-label="Video-1"></div>
+          <div class="video reveal" data-youtube="https://youtu.be/vU5jiC1tZYs?si=maqjaD12S_9SgPEA" data-label="Video-2"></div>
+        </div>
+
+        <h3 class="subhead reveal" data-i18n="gallery.title"></h3>
+        <!-- Add more photos by copying a line and changing the number -->
+        <div class="gallery">
+          <div class="photo reveal" data-src="images/gallery-1.jpg" data-label="Gallery photo 1"></div>
+          <div class="photo reveal" data-src="images/gallery-2.jpg" data-label="Gallery photo 2"></div>
+          <div class="photo reveal" data-src="images/gallery-3.jpg" data-label="Gallery photo 3"></div>
+          <div class="photo reveal" data-src="images/gallery-4.jpg" data-label="Gallery photo 4"></div>
+          <div class="photo reveal" data-src="images/gallery-5.jpg" data-label="Gallery photo 5"></div>
+          <div class="photo reveal" data-src="images/gallery-6.jpg" data-label="Gallery photo 6"></div>
+          <div class="photo reveal" data-src="images/gallery-7.jpg" data-label="Gallery photo 7"></div>
+          <div class="photo reveal" data-src="images/gallery-8.jpg" data-label="Gallery photo 8"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== EDUCATION ========== -->
+    <section class="section section--tight" id="education">
+      <div class="container">
+        <div class="edu reveal">
+          <div>
+            <p class="eyebrow mono" data-i18n="edu.eyebrow"></p>
+            <h2 data-i18n="edu.title"></h2>
+          </div>
+          <div class="edu__body">
+            <h3 data-i18n="edu.degree"></h3>
+            <p data-i18n="edu.school"></p>
+            <p class="muted" data-i18n="edu.note"></p>
+            <p class="tag-row"><span class="tag" data-i18n="edu.tagGks"></span><span class="tag" data-i18n="edu.tagTopik"></span></p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== CONTACT ========== -->
+    <section class="contact" id="contact">
+      <div class="container contact__inner">
+        <p class="eyebrow mono reveal" data-i18n="contact.eyebrow"></p>
+        <h2 class="contact__title reveal" data-i18n="contact.title"></h2>
+        <p class="contact__lead reveal" data-i18n="contact.lead"></p>
+        <div class="contact__links reveal">
+          <!-- EDIT: put your real contact details here -->
+          <a href="mailto:anousack6061@gmail.com" class="btn btn--primary btn--big"><span data-i18n="contact.email"></span> <span aria-hidden="true">↗</span></a>
+          <a href="https://www.linkedin.com/in/anousack-xayyakham-527081323/" class="btn btn--ghost" target="_blank" rel="noopener">LinkedIn</a>
+          <a href="https://www.facebook.com/jame.xayyakham" class="btn btn--ghost" target="_blank" rel="noopener">Facebook</a>
+          <a href="https://www.youtube.com/@ເລົ່າເກົາຫຼີLaoKoreaSeries" class="btn btn--ghost" target="_blank" rel="noopener">YouTube</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__inner">
+      <p>© <span id="year"></span> <span data-i18n="footer.text"></span></p>
+      <a href="#top" data-i18n="footer.top"></a>
+    </div>
+  </footer>
+
+  <!-- Detail pop-up for milestones, roles, projects and awards -->
+  <dialog class="modal" id="modal" aria-labelledby="modalTitle">
+    <button class="modal__close" id="modalClose" aria-label="Close">✕</button>
+    <figure class="modal__media" id="modalMedia">
+      <img id="modalImg" alt="">
+      <button class="modal__nav modal__nav--prev" id="modalPrev" aria-label="Previous photo">‹</button>
+      <button class="modal__nav modal__nav--next" id="modalNext" aria-label="Next photo">›</button>
+      <span class="modal__count mono" id="modalCount"></span>
+    </figure>
+    <div class="modal__body">
+      <p class="modal__meta mono"><span id="modalCat"></span> · <span id="modalYear"></span></p>
+      <h3 id="modalTitle"></h3>
+      <p class="muted" id="modalSub"></p>
+      <p id="modalText"></p>
+      <ul class="checklist" id="modalPoints"></ul>
+      <div class="modal__lesson" id="modalLesson">
+        <p class="mono" data-i18n="modal.lesson"></p>
+        <p id="modalLessonText"></p>
+      </div>
+    </div>
+  </dialog>
+
+  <!-- Lightbox for viewing photos larger -->
+  <div class="lightbox" id="lightbox" aria-hidden="true">
+    <button class="lightbox__close" id="lightboxClose" aria-label="Close">✕</button>
+    <img id="lightboxImg" alt="">
+  </div>
+
+  <!-- Animation libraries (smooth scrolling + scroll animations). The site still works if they fail to load. -->
+  <script src="https://cdn.jsdelivr.net/npm/lenis@1.1.13/dist/lenis.min.js" defer></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js" defer></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js" defer></script>
+
+  <!-- Language files: edit these to change the words on the page -->
+  <script src="lang/en.js" defer></script>
+  <script src="lang/lo.js" defer></script>
+  <script src="lang/th.js" defer></script>
+  <script src="lang/ko.js" defer></script>
+  <script src="data.js" defer></script>
+  <script src="script.js" defer></script>
+</body>
+</html>
